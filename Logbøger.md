@@ -10,4 +10,12 @@ Ingen.
 Næste gang:
 Forbered Case og overvej ideer. evt. Belbin
 
+Sted:
+Tidspunkt: 
+Forberedelse:
+Dagsorden:
+Tilstede: 
+Referat:
+
+
 
