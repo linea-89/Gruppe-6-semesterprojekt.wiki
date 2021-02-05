@@ -6,6 +6,7 @@ Gruppekontrakt er påbegyndt.
 
 Fravær: 
 Ingen.
+
 Næste gang:
 Forbered Case og overvej ideer.
 
