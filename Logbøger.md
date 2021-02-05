@@ -8,6 +8,6 @@ Fravær:
 Ingen.
 
 Næste gang:
-Forbered Case og overvej ideer.
+Forbered Case og overvej ideer. evt. Belbin
 
 
