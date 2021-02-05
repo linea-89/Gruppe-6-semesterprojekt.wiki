@@ -1,4 +1,10 @@
-
 5-2-2021
 
-12-2-2021
+Første møde.
+Vi har oprettet discord, Teams og Google Drev.
+Gruppekontrakt er påbegyndt.
+
+Næste gang:
+Forbered Case og overvej ideer.
+
+
