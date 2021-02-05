@@ -1,26 +1,18 @@
 5-2-2021
 
-Første møde.
-Vi har oprettet discord, Teams og Google Drev.
-Gruppekontrakt er påbegyndt.
 
-Fravær: 
-Ingen.
 
-Næste gang:
-Forbered Case og overvej ideer. evt. Belbin
+Sted: Online
 
-Sted:
+Tidspunkt: 8.00-10.30
 
-Tidspunkt: 
+Forberedelse: Ingen
 
-Forberedelse:
+Dagsorden: Intro
 
-Dagsorden:
-
-Tilstede:
+Tilstede: Alle. Simon 8.00-10.15
  
-Referat:
+Referat: Første møde. Vi har oprettet discord, Teams og Google Drev. Gruppekontrakt er påbegyndt.
 
-
+Næste gang: Forbered Case og overvej ideer. evt. Belbin
 
