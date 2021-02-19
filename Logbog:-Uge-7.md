@@ -44,6 +44,14 @@ _Efter vejledermøde:_
 ***
 
 **Fredag d. 19-04-2021**
+* Vi startede med at snakke om den feedback vi har fået i tirsdags.
+* Der skal laves vejlederkontrakt færdig: Formål
+* Problemanalyse: 
+    * Projektets udgangspunkt som er stillet af SDU: TV2 Case
+    * Udforskning af projektrammer: Must/Should/Could haves ud fra casen
+    * Igangsættende problem:  ”Der er ikke nok tid til at vise krediteringer”
+* Evt spg til TV2
+    * ”Hvorfor har i begrænset jer til 30 sekunder til at starte med? Har i fået klager omkring det eller var det et estimat i tænkte var passende til consumerne?”
 
 
 ***
