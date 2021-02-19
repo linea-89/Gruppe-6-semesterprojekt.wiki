@@ -4,7 +4,7 @@
 
 **Tidspunkt**: 
 Tirsdag: 09.00 - 14.50
-Fredag: 09.00 - ...
+Fredag: 09.00 - 14.15
 
 **Tilstede**: Alle.
 
@@ -74,4 +74,5 @@ _Efter vejledermøde:_
 [Link til referat](https://docs.google.com/document/d/1jl8XLJycOMvcGk52wtZ7wKlNUcmOZrtUSPZDj1pOhj4/edit?usp=sharing)
 
 **Næste gang:**
-* 
+* Skriv formål på vejlederkontrakt
+* Hvis Jeppe har kommet med feedback, laves det
