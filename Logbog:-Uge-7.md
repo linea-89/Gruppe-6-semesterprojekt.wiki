@@ -43,6 +43,8 @@ _Efter vejledermøde:_
 
 ***
 
+**Fredag d. 19-04-2021**
+
 **Referat:**
 [Link til referat](https://docs.google.com/document/d/1jl8XLJycOMvcGk52wtZ7wKlNUcmOZrtUSPZDj1pOhj4/edit?usp=sharing)
 
