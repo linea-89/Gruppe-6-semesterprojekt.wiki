@@ -58,6 +58,7 @@ _Efter vejledermøde:_
 * Dagsorden:
     * Problemanalyse udkast
     * Problemtræ:
+![](https://lh4.googleusercontent.com/Vt4kDpLv59X9sPDbo3SB1JVU9C1yFDz2zcgzPuUwU0mNYRPj4uXV1_UGC8DhZnb05A4KPtOL8xfzqdPWMntRxpwuphQSwSz3XJiq-fSf41NmKa2Za10u9ig88Xljx-McXxn4k0qU)
     * Første udkast til problemformulering:
 "Hvordan kan TV2 øge brugeroplevelsen for deres tv-seere når de tilgår krediteringer, under forudsætning af at alle krediteringer skal være tilgængelige (Ved hjælp af et credit-management system)”
     * Afgrænser:  Vi ser bort fra nogle ”should haves”, og vi lægger primært fokus på brugerne i stedet for tv-producenterne. Dette påbegyndes efter afklaring med Jeppe.
