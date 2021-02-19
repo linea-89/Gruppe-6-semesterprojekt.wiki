@@ -22,12 +22,12 @@ _Før vejledermøde:_
 * Det formelle krav for inceptionsdokumentet påbegyndes
 * Vi skriver inceptionsdokumentet i Google docs - indtil videre, det skal afleveres d. 19 marts, der er poster session d. 16 marts
 * Vi starter med gruppeprofil i inceptionsdokumentet
-* * Top 2 teamroller skrives ind i flipchart
-* * List of 5 strengths and weaknesses
-* * Action points: Enable the team to increase its effectiveness. 
+    * Top 2 teamroller skrives ind i flipchart
+    * List of 5 strengths and weaknesses
+    * Action points: Enable the team to increase its effectiveness. 
 * Vi har snakket meget om hvilke roller vi ser os selv som, og dem vi er blevet tildelt i Belbin testen.
-* * Vi er blevet enige om de forskellige kombinationer af teamroller vi har, og opdelt dem på den måde
-* * Vi har påbegyndt vores gruppes styrker, svagheder og action points
+    * Vi er blevet enige om de forskellige kombinationer af teamroller vi har, og opdelt dem på den måde
+    * Vi har påbegyndt vores gruppes styrker, svagheder og action points
 * Vi gennemgik projektforslaget igen, og snakkede om gamle/nye ideer til produktet og projektet
 
 **Spørgsmål til Jeppe vi har haft i løbet ad dagen: **
@@ -44,6 +44,10 @@ _Efter vejledermøde:_
 ***
 
 **Fredag d. 19-04-2021**
+
+
+***
+
 
 **Referat:**
 [Link til referat](https://docs.google.com/document/d/1jl8XLJycOMvcGk52wtZ7wKlNUcmOZrtUSPZDj1pOhj4/edit?usp=sharing)
