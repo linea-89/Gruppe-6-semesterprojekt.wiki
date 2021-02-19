@@ -13,7 +13,7 @@ Fredag: 09.00 - ...
 
 ***
 
-**Tirdag d. 16-04-2021**: 
+**Tirdag d. 16-02-2021**: 
 
 _Før vejledermøde:_
 * Vi gennemgår alle ændringer siden sidste gang vi mødtes
@@ -43,7 +43,7 @@ _Efter vejledermøde:_
 
 ***
 
-**Fredag d. 19-04-2021**
+**Fredag d. 19-02-2021**
 * Vi startede med at snakke om den feedback vi har fået i tirsdags.
 * Der skal laves vejlederkontrakt færdig: Formål
 * Problemanalyse: 
@@ -52,6 +52,18 @@ _Efter vejledermøde:_
     * Igangsættende problem:  ”Der er ikke nok tid til at vise krediteringer”
 * Evt spg til TV2
     * ”Hvorfor har i begrænset jer til 30 sekunder til at starte med? Har i fået klager omkring det eller var det et estimat i tænkte var passende til consumerne?”
+    * Det betyder at ikke alle medvirkende bliver krediteret og kan medvirke til utilfredshed hos de medvirkende og producenter der bliver fravalgt i krediteringen. (Dette skal verificeres - fx ved at spørge TV2?)
+* Første udkast til problemformulering:
+    * "Hvordan kan TV2 øge brugeroplevelsen for deres tv-seere når de tilgår krediteringer, under forudsætning af at alle krediteringer skal være tilgængelige (Ved hjælp af et credit-management system)”
+* Dagsorden:
+    * Problemanalyse udkast
+    * Problemtræ:
+    * Første udkast til problemformulering:
+"Hvordan kan TV2 øge brugeroplevelsen for deres tv-seere når de tilgår krediteringer, under forudsætning af at alle krediteringer skal være tilgængelige (Ved hjælp af et credit-management system)”
+    * Afgrænser:  Vi ser bort fra nogle ”should haves”, og vi lægger primært fokus på brugerne i stedet for tv-producenterne. Dette påbegyndes efter afklaring med Jeppe.
+    * Lidt til Perspektivering: TV2 kan få merindtjening ved at frigive de 30 sekunder til reklamer pga. vores produkt… antagelse, vi har ingen måde at måle/verificere det medmindre vi lægger fokus på det
+    * Der er udarbejdet et udkast til problemanalyse, denne sendes til Jeppe da vi er i tvivl om vi skaber et nyt produkt eller designer/forbedre noget eksisterende. 
+
 
 
 ***
