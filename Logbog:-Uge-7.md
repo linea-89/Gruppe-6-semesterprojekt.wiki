@@ -13,7 +13,7 @@ Fredag: 09.00 - ...
 
 ***
 
-**Dagsorden**: 
+**Tirdag d. 16-04-2021**: 
 
 _Før vejledermøde:_
 * Vi gennemgår alle ændringer siden sidste gang vi mødtes
