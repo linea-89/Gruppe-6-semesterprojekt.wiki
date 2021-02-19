@@ -30,7 +30,7 @@ _Før vejledermøde:_
     * Vi har påbegyndt vores gruppes styrker, svagheder og action points
 * Vi gennemgik projektforslaget igen, og snakkede om gamle/nye ideer til produktet og projektet
 
-**Spørgsmål til Jeppe vi har haft i løbet ad dagen: **
+**Spørgsmål til Jeppe vi har haft i løbet ad dagen**:
 * Skal vi danne leder ud fra Belbin? Hvor meget fokus skal vi ligge på rollerne?
 * Tidsplan og faser: Gantt kort og hvad skal vi gøre efter vejledermødet? What is the next step?
 * Snak med Jeppe om ny ide, Shazam lignende app;
