@@ -1,1 +1,1 @@
-Her skal væres gruppekontrakt sættes ind.
+[Gruppekontrakt](https://docs.google.com/document/d/1a0YcQqPZ3E5NvosGmj7B428V1bnlYt_9kWokbYmQmvo/edit?usp=sharing)
