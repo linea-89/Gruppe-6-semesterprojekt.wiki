@@ -20,7 +20,7 @@ _Før vejledermøde:_
 * Vi har en problemstilling givet af TV2 hvoraf vi har blevet enig om en vision omkring løsningen
 * Vi har gjort os tanker til ideer til problemstillingen, som vi indsatte som en brainstorm på Miro
 * Et udkast til et problemtræ er blevet udarbejdet af Simon
-![](<blockquote class="imgur-embed-pub" lang="en" data-id="a/7xZidAb" data-context="false" ><a href="//imgur.com/a/7xZidAb"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
+![](https://imgur.com/Sj85zyu)
 * Vi blev enige om en slags prototype som kan tilgås via fx. tv2-play, en hjemmeside eller selvstændig app.
 
 _Efter vejledermøde:_
