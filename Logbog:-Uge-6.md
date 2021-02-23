@@ -19,8 +19,7 @@ _Før vejledermøde:_
 * Udarbejdet projektforslag, gruppe- og vejlederkontrakt
 * Vi har en problemstilling givet af TV2 hvoraf vi har blevet enig om en vision omkring løsningen
 * Vi har gjort os tanker til ideer til problemstillingen, som vi indsatte som en brainstorm på Miro
-* Et udkast til et problemtræ er blevet udarbejdet af Simon
-![](https://imgur.com/a/7xZidAb)
+* Et udkast til et problemtræ er blevet udarbejdet af Simon: ![](https://imgur.com/a/7xZidAb)
 * Vi blev enige om en slags prototype som kan tilgås via fx. tv2-play, en hjemmeside eller selvstændig app.
 
 _Efter vejledermøde:_
