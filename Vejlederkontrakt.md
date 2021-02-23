@@ -1,1 +1,1 @@
-Her skal vores vejlederkontrakt være.
+[Vejlederkontrakt](https://docs.google.com/document/d/1nIXJ07F2RP1BYQpVTJ8cTr8UHwx8ldjPJ2AZln3vdp8/edit?usp=sharing)
