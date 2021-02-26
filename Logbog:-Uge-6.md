@@ -10,6 +10,9 @@ Fredag: 09.00 - 12.30
 
 **Forberedelse**: 
 * Ideer og tanker til projektforslag - belbin for dem der havde tid
+* Moscow: 
+Første udgave: https://imgur.com/bgPBK1t
+Første "rigtige" udgave: https://imgur.com/50JgncM
 
 ***
 
