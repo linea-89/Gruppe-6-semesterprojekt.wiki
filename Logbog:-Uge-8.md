@@ -69,4 +69,4 @@ _Plan for næste gang_:
 **Næste gang:**
 * Forberedelse til TV2
 * Use cases?
-* Se GSE  hvad emner kommes der ind på som er relevante til projektet.
+* Se GSE --> hvad emner kommes der ind på som er relevante til projektet.
