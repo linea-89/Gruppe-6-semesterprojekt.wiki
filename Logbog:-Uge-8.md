@@ -57,10 +57,7 @@ _Plan for næste gang_:
 * Rette til i inceptionsdokumentet, problemanalysen omskrives en smule efter Jeppes feedback. Så der dannes en form for flow i dokumentet, da en af Jeppes kommentarer var; hvordan alt dette første os til problemformuleringen osv. 
 * Opdater Moscow kravene efter vores krav, det tilføjes flere krav løbende. https://imgur.com/sNYqSth
 
-**På tirsdag:**
-* Forberedelse til TV2
-* Use cases?
-* Se GSE  hvad emner kommes der ind på som er relevante til projektet.
+
 
 
 ***
@@ -70,5 +67,6 @@ _Plan for næste gang_:
 [Link til referat](https://docs.google.com/document/d/1jl8XLJycOMvcGk52wtZ7wKlNUcmOZrtUSPZDj1pOhj4/edit?usp=sharing)
 
 **Næste gang:**
-* Skriv formål på vejlederkontrakt
-* Hvis Jeppe har kommet med feedback, laves det
+* Forberedelse til TV2
+* Use cases?
+* Se GSE  hvad emner kommes der ind på som er relevante til projektet.
