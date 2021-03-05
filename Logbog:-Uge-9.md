@@ -42,7 +42,7 @@ _Plan for næste gang_:
 ***
 
 **Referat:**
-[![Link til referat](https://drive.google.com/file/d/1ANlZiOGvtKFdlqZcpCmXs2OaZFYR6eTM/view?usp=sharing)]()
+[Link til referat](https://drive.google.com/file/d/1ANlZiOGvtKFdlqZcpCmXs2OaZFYR6eTM/view?usp=sharing)
 
 **Næste gang:**
 * Vi ændrer derefter aktør- og brugsmønster listerne og til slut use case diagrammet
