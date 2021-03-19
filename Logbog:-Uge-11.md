@@ -30,7 +30,7 @@ Fredag: 12.00 - 14.00
     * Generelt set: Korte ned på tekst hvor vi kan, tabeller skal der udvælges det vigtigste og resten i bilag, manglende nummeringer på figurer
     * CPS, har vi nogle overvejelser om dette? Jeppe ville fortælle nærmere
 
-* **Næste gang:**
+**Næste gang:**
 * Kig checkliste igennem
 * Simon kigger layout og kigger problemanalyse
 * Læs inceptionsdokumentet igennem
