@@ -51,5 +51,5 @@ Fredag: 12.00 - 14.00
 [Referat](https://docs.google.com/document/d/1FXnQQhFP82rm_FZCTSbauE4vYmYvutm4vDyGZSDJA-U/edit?usp=sharing)
 
 **Næste gang:**
-
+Scrum.
 
