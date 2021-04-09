@@ -55,5 +55,5 @@ og Produkt owner: Line
 [Referat](https://docs.google.com/document/d/19C4eAJMrilW0NVi4_168hjiYVPxpW_O0UBAQ8Ko219w/edit?usp=sharing)
 
 **Næste gang:**
----
+* Vent på respons fra Jeppe
 
