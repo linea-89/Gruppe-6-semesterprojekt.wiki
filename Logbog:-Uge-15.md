@@ -32,7 +32,7 @@ Tirsdag: 07.45 - 15.00
 
 ***
 
-**Fredag d. 09-03-2021**
+**Fredag d. 16-04-2021**
 * Opsat rapport efter checkliste/skelet
 * Test af foreløbig kode
 
