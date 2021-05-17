@@ -3,7 +3,7 @@
 **Sted**: Online
 
 **Tidspunkt**: 
-Mandag: 14.00 - 16.00
+Mandag: 14.00 - 16.00 <br>
 Tirsdag: 7.45 - 16.00
 
 **Tilstede**: Alle.
