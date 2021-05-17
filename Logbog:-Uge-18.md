@@ -3,8 +3,8 @@
 **Sted**: Online
 
 **Tidspunkt**: <br>
-Tirsdag: 7.45 - 16.00 <br>
-Onsdag: 09.00 - 16.00
+Mandag: 14.00 - 16.00 <br>
+Tirsdag: 7.45 - 16.00
 
 **Tilstede**: Alle.
 
@@ -13,38 +13,37 @@ Onsdag: 09.00 - 16.00
 
 ***
 
-**Tirsdag d. 11-05-2021**: <br>
-**Dagsorden**:
-* Vejledermøde 8.00 - besvarelse på spørgsmål I referat
-* Aftale om fremtidigt mødetidspunkt: kl. 9
-* Foreløbig deadline med koden 21.05.2021
-* Foreløbig deadline med koden 27.01.2021
-* fra 8.45 - 11.30 arbejdes der i grupperne med cps rapporten.
-* Vi mødes 12.30 om opsummering af cps rapport
-* Vi påbegynder gennemgang af al den kodning vi har nået indtil videre 13.30.
+**Mandag d. 03-05-2021**: 
 
+**Dagsorden**:
+* Kigger back loggen igennem, vi har lavet en prioritering over kravene
+* Spørgsmål til Jeppe:
+    * Design af persistens mekanisme: Hvad gør med db? Framework eller følge datamanagement lektion?
+    * Local host, hvad gør vi? Intellij vil have at vi har vores egen localhost/server, hvordan får vi en fælles server til database?
 
 **Næste gang:**
-* 
+* Persistens løsning, efter svar fra Jeppe - spørgetime torsdag.
 
 ***
 
-**Onsdag d. 12-05-2021** <br>
-* Møde kl. 09
-* Simon tropper op efter frokost <br>
-
-**Dagsorden**:
-* Theis, Line og Mette: Foresætter på facadeklassen
-* Aksel: Clean up the code + commentary.
-* Emil: I17 - Dobbelttjek at alle attributter som skal bruges, er med - ellers blive DB-arbejdet besværligt
-* Pointe: Hvad gør vi med bios til produktioner/credit?
-
+**Fredag d. 04-05-2021**
+* Vi starter med at opsætte databasen efter vejledermødet, vi ved hvad vi skal arbejde med:
+* Database connection med elephantSQL
+* Maven dependencies med JUunit og Postgress driver
+* Påbegynde det dejlige tastearbejde, for de forskellige klasser/tables (Insert into)
+Pause 11.45 - 12.45
+* Foresætte tastearbejde, dette implementeres:
+    * createProduction() (tog laaang tid): Simon og Aksel
+    * sql tabeller med language, genre, kredittyper (Alle enums fra java kode til tabeller): Theis & Emil
+    * createCredits(): Line og Mette
+* Spørgsmål: Lucidchart, normalisering, credit og produktion.
+* Husk: CreditName/Person i credit klassen
 
 
 ***
 
 **Referat:**
-[Referat](https://docs.google.com/document/d/17_oKzLT3jyq1MwlEE-Pts_rRskfRkUz3BYc8F8wMfwY/edit?usp=sharing)
+[Referat](https://docs.google.com/document/d/12qSPKooc-_jVeaqIpWhVgYE-QOnSz1J1yKM4sc7K1dc/edit?usp=sharing)
 
 **Næste gang:**
 * 
