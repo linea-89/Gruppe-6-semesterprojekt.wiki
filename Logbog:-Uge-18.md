@@ -32,6 +32,7 @@ Onsdag: 09.00 - 16.00
 **Onsdag d. 12-05-2021** <br>
 * Møde kl. 09
 * Simon tropper op efter frokost <br>
+
 **Dagsorden**:
 * Theis, Line og Mette: Foresætter på facadeklassen
 * Aksel: Clean up the code + commentary.
