@@ -22,7 +22,7 @@ Pause fra 12.00 - 12.30
 * JUunit + oprydning i datafacade-klassen: Theis, Simon og Line
 * GUI: Aksel, Emil og Mette - Mere brugervenligt
 * Evt. fremtidige tanker: BLOB til image storage, i stedet for det ligger i en fil i vores projekt
-
+***
 **Tirsdag d. 11-05-2021**: <br>
 **Dagsorden**:
 * Vejledermøde 8.00 - besvarelse på spørgsmål I referat
