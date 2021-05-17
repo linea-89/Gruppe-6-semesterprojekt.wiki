@@ -2,7 +2,7 @@
 
 **Sted**: Online
 
-**Tidspunkt**: 
+**Tidspunkt**: <br>
 Mandag: 14.00 - 16.00 <br>
 Tirsdag: 7.45 - 16.00
 
