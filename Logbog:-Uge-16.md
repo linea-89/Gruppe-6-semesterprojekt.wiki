@@ -29,11 +29,9 @@ Fredag:
 
 ***
 
-**Fredag d. 16-04-2021**
-* 
-
-**Dagsorden**:
-
+**Fredag d. 23-04-2021**
+* Spørgsmål til cps: ”Hvordan skal vi inkorporere cps? Som human interaction med computer og mus? Eller skal vi finde på ting?”
+* Skal vi dele rapporten op 1 og 2 iteration i hovedteksten?
 
 ***
 
